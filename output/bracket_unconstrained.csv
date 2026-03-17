@@ -1,0 +1,68 @@
+run,slot,round_num,round_name,region,team1_id,team1_name,team1_seed,team1_win_prob,team2_id,team2_name,team2_seed,team2_win_prob,winner_id,winner_name,winner_seed,upset
+Unconstrained,Z11,0,Play-In,West,1301,NC State,11,0.5103,1400,Texas,11,0.4897,1301,NC State,11,False
+Unconstrained,Y11,0,Play-In,Midwest,1275,Miami (OH),11,0.4106,1374,SMU,11,0.5894,1374,SMU,11,False
+Unconstrained,X16,0,Play-In,South,1250,Lehigh,16,0.5636,1341,Prairie View A&M,16,0.4364,1250,Lehigh,16,False
+Unconstrained,Y16,0,Play-In,Midwest,1224,Howard,16,0.3781,1420,UMBC,16,0.6219,1420,UMBC,16,False
+Unconstrained,R1Y5,1,Round of 64,Midwest,1403,Texas Tech,5,0.7485,1103,Akron,12,0.2515,1103,Akron,12,True
+Unconstrained,R1Y6,1,Round of 64,Midwest,1397,Tennessee,6,0.6736,1374,SMU,11,0.3264,1397,Tennessee,6,False
+Unconstrained,R1Y7,1,Round of 64,Midwest,1246,Kentucky,7,0.5783,1365,Santa Clara,10,0.4217,1365,Santa Clara,10,True
+Unconstrained,R1Y8,1,Round of 64,Midwest,1208,Georgia,8,0.6195,1387,Saint Louis,9,0.3805,1208,Georgia,8,False
+Unconstrained,R1Z1,1,Round of 64,West,1112,Arizona,1,0.9595,1254,LIU Brooklyn,16,0.0405,1112,Arizona,1,False
+Unconstrained,R1Z2,1,Round of 64,West,1345,Purdue,2,0.8507,1474,Queens University,15,0.1493,1345,Purdue,2,False
+Unconstrained,R1Z4,1,Round of 64,West,1116,Arkansas,4,0.8767,1218,Hawaii,13,0.1233,1116,Arkansas,4,False
+Unconstrained,R1Y4,1,Round of 64,Midwest,1104,Alabama,4,0.8492,1220,Hofstra,13,0.1508,1104,Alabama,4,False
+Unconstrained,R1Z5,1,Round of 64,West,1458,Wisconsin,5,0.7521,1219,High Point,12,0.2479,1219,High Point,12,True
+Unconstrained,R1Z6,1,Round of 64,West,1140,BYU,6,0.626,1301,NC State,11,0.374,1140,BYU,6,False
+Unconstrained,R1Z7,1,Round of 64,West,1274,Miami,7,0.6753,1281,Missouri,10,0.3247,1281,Missouri,10,True
+Unconstrained,R1Z8,1,Round of 64,West,1437,Villanova,8,0.527,1429,Utah State,9,0.473,1437,Villanova,8,False
+Unconstrained,R1Z3,1,Round of 64,West,1211,Gonzaga,3,0.8964,1244,Kennesaw State,14,0.1036,1211,Gonzaga,3,False
+Unconstrained,R1Y3,1,Round of 64,Midwest,1438,Virginia,3,0.9253,1460,Wright State,14,0.0747,1438,Virginia,3,False
+Unconstrained,R1W1,1,Round of 64,East,1181,Duke,1,0.9221,1373,Siena,16,0.0779,1181,Duke,1,False
+Unconstrained,R1Y1,1,Round of 64,Midwest,1276,Michigan,1,0.8827,1420,UMBC,16,0.1173,1276,Michigan,1,False
+Unconstrained,R1W3,1,Round of 64,East,1277,Michigan State,3,0.7899,1295,North Dakota State,14,0.2101,1277,Michigan State,3,False
+Unconstrained,R1W4,1,Round of 64,East,1242,Kansas,4,0.8617,1465,California Baptist,13,0.1383,1242,Kansas,4,False
+Unconstrained,R1W2,1,Round of 64,East,1163,UConn,2,0.8787,1202,Furman,15,0.1213,1163,UConn,2,False
+Unconstrained,R1W5,1,Round of 64,East,1385,St. John's,5,0.7663,1320,Northern Iowa,12,0.2337,1385,St. John's,5,False
+Unconstrained,R1W6,1,Round of 64,East,1257,Louisville,6,0.6812,1378,South Florida,11,0.3188,1378,South Florida,11,True
+Unconstrained,R1W8,1,Round of 64,East,1326,Ohio State,8,0.6276,1395,TCU,9,0.3724,1326,Ohio State,8,False
+Unconstrained,R1X1,1,Round of 64,South,1196,Florida,1,0.9244,1250,Lehigh,16,0.0756,1196,Florida,1,False
+Unconstrained,R1W7,1,Round of 64,East,1417,UCLA,7,0.6448,1416,UCF,10,0.3552,1416,UCF,10,True
+Unconstrained,R1X3,1,Round of 64,South,1228,Illinois,3,0.8337,1335,Pennsylvania,14,0.1663,1228,Illinois,3,False
+Unconstrained,R1X4,1,Round of 64,South,1304,Nebraska,4,0.7944,1407,Troy,13,0.2056,1304,Nebraska,4,False
+Unconstrained,R1X5,1,Round of 64,South,1435,Vanderbilt,5,0.7297,1270,McNeese,12,0.2703,1435,Vanderbilt,5,False
+Unconstrained,R1X6,1,Round of 64,South,1314,North Carolina,6,0.64,1433,VCU,11,0.36,1433,VCU,11,True
+Unconstrained,R1X7,1,Round of 64,South,1388,Saint Mary's,7,0.6606,1401,Texas A&M,10,0.3394,1401,Texas A&M,10,True
+Unconstrained,R1X8,1,Round of 64,South,1155,Clemson,8,0.387,1234,Iowa,9,0.613,1234,Iowa,9,True
+Unconstrained,R1X2,1,Round of 64,South,1222,Houston,2,0.9062,1225,Idaho,15,0.0938,1222,Houston,2,False
+Unconstrained,R1Y2,1,Round of 64,Midwest,1235,Iowa State,2,0.9148,1398,Tennessee State,15,0.0852,1235,Iowa State,2,False
+Unconstrained,R2Y4,2,Round of 32,Midwest,1104,Alabama,4,0.7964,1103,Akron,12,0.2036,1104,Alabama,4,False
+Unconstrained,R2Z4,2,Round of 32,West,1116,Arkansas,4,0.833,1219,High Point,12,0.167,1116,Arkansas,4,False
+Unconstrained,R2Z3,2,Round of 32,West,1211,Gonzaga,3,0.6016,1140,BYU,6,0.3984,1211,Gonzaga,3,False
+Unconstrained,R2Z2,2,Round of 32,West,1345,Purdue,2,0.7252,1281,Missouri,10,0.2748,1345,Purdue,2,False
+Unconstrained,R2Z1,2,Round of 32,West,1112,Arizona,1,0.8388,1437,Villanova,8,0.1612,1112,Arizona,1,False
+Unconstrained,R2Y3,2,Round of 32,Midwest,1438,Virginia,3,0.6615,1397,Tennessee,6,0.3385,1438,Virginia,3,False
+Unconstrained,R2Y1,2,Round of 32,Midwest,1276,Michigan,1,0.7523,1208,Georgia,8,0.2477,1276,Michigan,1,False
+Unconstrained,R2W1,2,Round of 32,East,1181,Duke,1,0.7207,1326,Ohio State,8,0.2793,1181,Duke,1,False
+Unconstrained,R2W3,2,Round of 32,East,1277,Michigan State,3,0.6712,1378,South Florida,11,0.3288,1277,Michigan State,3,False
+Unconstrained,R2Y2,2,Round of 32,Midwest,1235,Iowa State,2,0.7381,1365,Santa Clara,10,0.2619,1235,Iowa State,2,False
+Unconstrained,R2W4,2,Round of 32,East,1242,Kansas,4,0.4067,1385,St. John's,5,0.5933,1385,St. John's,5,True
+Unconstrained,R2W2,2,Round of 32,East,1163,UConn,2,0.7582,1416,UCF,10,0.2418,1163,UConn,2,False
+Unconstrained,R2X4,2,Round of 32,South,1304,Nebraska,4,0.4157,1435,Vanderbilt,5,0.5843,1435,Vanderbilt,5,True
+Unconstrained,R2X3,2,Round of 32,South,1228,Illinois,3,0.7752,1433,VCU,11,0.2248,1228,Illinois,3,False
+Unconstrained,R2X1,2,Round of 32,South,1196,Florida,1,0.8015,1234,Iowa,9,0.1985,1196,Florida,1,False
+Unconstrained,R2X2,2,Round of 32,South,1222,Houston,2,0.8095,1401,Texas A&M,10,0.1905,1222,Houston,2,False
+Unconstrained,R3W1,3,Sweet 16,East,1181,Duke,1,0.7715,1385,St. John's,5,0.2285,1181,Duke,1,False
+Unconstrained,R3Z2,3,Sweet 16,West,1345,Purdue,2,0.6022,1211,Gonzaga,3,0.3978,1345,Purdue,2,False
+Unconstrained,R3Z1,3,Sweet 16,West,1112,Arizona,1,0.7552,1116,Arkansas,4,0.2448,1112,Arizona,1,False
+Unconstrained,R3Y1,3,Sweet 16,Midwest,1276,Michigan,1,0.6527,1104,Alabama,4,0.3473,1276,Michigan,1,False
+Unconstrained,R3X2,3,Sweet 16,South,1222,Houston,2,0.5306,1228,Illinois,3,0.4694,1222,Houston,2,False
+Unconstrained,R3X1,3,Sweet 16,South,1196,Florida,1,0.7024,1435,Vanderbilt,5,0.2976,1196,Florida,1,False
+Unconstrained,R3W2,3,Sweet 16,East,1163,UConn,2,0.6069,1277,Michigan State,3,0.3931,1163,UConn,2,False
+Unconstrained,R3Y2,3,Sweet 16,Midwest,1235,Iowa State,2,0.6568,1438,Virginia,3,0.3432,1235,Iowa State,2,False
+Unconstrained,R4W1,4,Elite 8,East,1181,Duke,1,0.7072,1163,UConn,2,0.2928,1181,Duke,1,False
+Unconstrained,R4Y1,4,Elite 8,Midwest,1276,Michigan,1,0.6223,1235,Iowa State,2,0.3777,1276,Michigan,1,False
+Unconstrained,R4Z1,4,Elite 8,West,1112,Arizona,1,0.6019,1345,Purdue,2,0.3981,1112,Arizona,1,False
+Unconstrained,R4X1,4,Elite 8,South,1196,Florida,1,0.5009,1222,Houston,2,0.4991,1196,Florida,1,False
+Unconstrained,R5WX,5,Final Four,East,1181,Duke,1,0.6019,1196,Florida,1,0.3981,1181,Duke,1,False
+Unconstrained,R5YZ,5,Final Four,Midwest,1276,Michigan,1,0.5537,1112,Arizona,1,0.4463,1276,Michigan,1,False
+Unconstrained,R6CH,6,Championship,East,1181,Duke,1,0.5841,1276,Michigan,1,0.4159,1181,Duke,1,False

@@ -1,0 +1,16 @@
+name: venv-march
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.13
+  - pip
+  - pip:
+    - pandas==3.0.1
+    - numpy==2.4.3
+    - scikit-learn==1.8.0
+    - matplotlib==3.10.8
+    - seaborn==0.13.2
+    - openpyxl==3.1.5
+    - scipy==1.17.1
+    - joblib==1.5.3
