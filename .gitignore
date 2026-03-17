@@ -7,7 +7,7 @@ env/
 venv/
 .venv
 venv-march/
-/data
+data/
 
 # Data files
 
