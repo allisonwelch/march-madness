@@ -85,9 +85,7 @@ ALL_FEAT_NAMES: list[str] | None = None   # populated on first call
 
 def _all_feature_names() -> list[str]:
     cols = DEV_FEATURE_COLS + ["Seed", "massey_rank"]
-    names = []
-    for c in cols:
-        names += [f"t1_{c}", f"t2_{c}", f"diff_{c}"]
+    names = [f"diff_{c}" for c in cols]
     names.append("round")
     return names
 
@@ -110,7 +108,7 @@ def matchup_features(
         v2 = t2_feats.get(c, np.nan)
         v1 = 0.0 if pd.isna(v1) else float(v1)
         v2 = 0.0 if pd.isna(v2) else float(v2)
-        row += [v1, v2, v1 - v2]
+        row.append(v1 - v2)
     row.append(float(round_num))
     if ALL_FEAT_NAMES is None:
         ALL_FEAT_NAMES = _all_feature_names()

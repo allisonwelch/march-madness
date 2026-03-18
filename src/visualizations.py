@@ -53,7 +53,7 @@ def plot_feature_importance(importance_dict: dict, top_n: int = 30, fname: str =
             return "Round"
         return "Other"
 
-    _palette_colors = ["#f36f3f", "#ffd166", "#5ee28f", "#30babb"]
+    _palette_colors = ["#355070","#6d597a","#b56576","#e56b6f","#e88c7d","#eaac8b"]
     # Assign colors in the order each category first appears (top → bottom in chart)
     cats_in_order: list[str] = []
     for n in names:
@@ -66,7 +66,7 @@ def plot_feature_importance(importance_dict: dict, top_n: int = 30, fname: str =
 
     fig, ax = plt.subplots(figsize=(10, 9))
     y_pos = range(len(names))
-    ax.barh(y_pos, vals, color=colors, alpha=0.5, edgecolor=colors, linewidth=3.0)
+    ax.barh(y_pos, vals, color=colors, alpha=0.9, edgecolor=colors, linewidth=3.0)
     ax.set_yticks(y_pos)
     ax.set_yticklabels([n.replace("diff_", "Δ ").replace("t1_", "").replace("t2_", "") for n in names],
                        fontsize=8)

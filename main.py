@@ -185,23 +185,23 @@ print("STEP 8 – Generating visualizations")
 print("="*60)
 
 print("  Plotting feature importance...")
-plot_feature_importance(importances, top_n=30, fname="feature_importance.png")
+plot_feature_importance(importances, top_n=30, fname="feature_importance_v2.png")
 
 print("  Plotting unconstrained win-probability heatmap...")
-plot_win_probability_heatmap(sim_unconstrained, fname="win_prob_heatmap_unconstrained.png")
+plot_win_probability_heatmap(sim_unconstrained, fname="win_prob_heatmap_unconstrained_v2.png")
 
 print("  Plotting constrained win-probability heatmap...")
-plot_win_probability_heatmap(sim_constrained, fname="win_prob_heatmap_constrained.png")
+plot_win_probability_heatmap(sim_constrained, fname="win_prob_heatmap_constrained_v2.png")
 
 print("  Plotting Florida path to championship...")
 if florida_id:
-    plot_florida_path(sim_constrained, florida_id, fname="florida_path.png")
+    plot_florida_path(sim_constrained, florida_id, fname="florida_path_v2.png")
 
 print("  Plotting upset analysis (unconstrained)...")
-plot_upset_analysis(sim_unconstrained, upset_picks, fname="upset_analysis_unconstrained.png")
+plot_upset_analysis(sim_unconstrained, upset_picks, fname="upset_analysis_unconstrained_v2.png")
 
 print("  Plotting upset analysis (constrained)...")
-plot_upset_analysis(sim_constrained, upset_picks, fname="upset_analysis_constrained.png")
+plot_upset_analysis(sim_constrained, upset_picks, fname="upset_analysis_constrained_v2.png")
 
 
 # ── 9. Save bracket outputs ────────────────────────────────────────────────────
@@ -209,10 +209,10 @@ print("\n" + "="*60)
 print("STEP 9 – Saving bracket outputs")
 print("="*60)
 
-save_bracket_text(sim_unconstrained, "bracket_unconstrained.txt")
-save_bracket_csv(sim_unconstrained,  "bracket_unconstrained.csv")
-save_bracket_text(sim_constrained,   "bracket_constrained.txt")
-save_bracket_csv(sim_constrained,    "bracket_constrained.csv")
+save_bracket_text(sim_unconstrained, "bracket_unconstrained_v2.txt")
+save_bracket_csv(sim_unconstrained,  "bracket_unconstrained_v2.csv")
+save_bracket_text(sim_constrained,   "bracket_constrained_v2.txt")
+save_bracket_csv(sim_constrained,    "bracket_constrained_v2.csv")
 
 
 # ── 10. Print final bracket summaries ─────────────────────────────────────────

@@ -1,0 +1,225 @@
+2026 NCAA Men's Basketball Tournament Bracket
+Simulation: Unconstrained
+Champion: Duke
+======================================================================
+
+PLAY-IN
+--------------------------------------------------
+  ✓ (11) NC State              54.3%  vs
+    (11) Texas                 45.7%  →  WINNER: NC State
+
+    (11) Miami (OH)            34.0%  vs
+  ✓ (11) SMU                   66.0%  →  WINNER: SMU
+
+  ✓ (16) Lehigh                57.3%  vs
+    (16) Prairie View A&M      42.7%  →  WINNER: Lehigh
+
+    (16) Howard                33.3%  vs
+  ✓ (16) UMBC                  66.7%  →  WINNER: UMBC
+
+
+ROUND OF 64
+--------------------------------------------------
+    ( 5) Texas Tech            73.0%  vs
+  ✓ (12) Akron                 27.0%  →  WINNER: Akron ← UPSET
+
+  ✓ ( 6) Tennessee             74.7%  vs
+    (11) SMU                   25.3%  →  WINNER: Tennessee
+
+    ( 7) Kentucky              55.9%  vs
+  ✓ (10) Santa Clara           44.1%  →  WINNER: Santa Clara ← UPSET
+
+  ✓ ( 8) Georgia               64.6%  vs
+    ( 9) Saint Louis           35.4%  →  WINNER: Georgia
+
+  ✓ ( 1) Arizona               93.4%  vs
+    (16) LIU Brooklyn          6.6%  →  WINNER: Arizona
+
+  ✓ ( 2) Purdue                91.8%  vs
+    (15) Queens University     8.2%  →  WINNER: Purdue
+
+  ✓ ( 4) Arkansas              85.6%  vs
+    (13) Hawaii                14.4%  →  WINNER: Arkansas
+
+  ✓ ( 4) Alabama               84.0%  vs
+    (13) Hofstra               16.0%  →  WINNER: Alabama
+
+  ✓ ( 5) Wisconsin             79.8%  vs
+    (12) High Point            20.2%  →  WINNER: Wisconsin
+
+  ✓ ( 6) BYU                   66.5%  vs
+    (11) NC State              33.5%  →  WINNER: BYU
+
+    ( 7) Miami                 68.3%  vs
+  ✓ (10) Missouri              31.7%  →  WINNER: Missouri ← UPSET
+
+    ( 8) Villanova             47.3%  vs
+  ✓ ( 9) Utah State            52.7%  →  WINNER: Utah State ← UPSET
+
+  ✓ ( 3) Gonzaga               83.7%  vs
+    (14) Kennesaw State        16.3%  →  WINNER: Gonzaga
+
+  ✓ ( 3) Virginia              91.5%  vs
+    (14) Wright State          8.5%  →  WINNER: Virginia
+
+  ✓ ( 1) Duke                  94.6%  vs
+    (16) Siena                 5.4%  →  WINNER: Duke
+
+  ✓ ( 1) Michigan              83.8%  vs
+    (16) UMBC                  16.2%  →  WINNER: Michigan
+
+  ✓ ( 3) Michigan State        84.7%  vs
+    (14) North Dakota State    15.3%  →  WINNER: Michigan State
+
+  ✓ ( 4) Kansas                85.0%  vs
+    (13) California Baptist    15.0%  →  WINNER: Kansas
+
+  ✓ ( 2) UConn                 92.7%  vs
+    (15) Furman                7.3%  →  WINNER: UConn
+
+  ✓ ( 5) St. John's            72.4%  vs
+    (12) Northern Iowa         27.6%  →  WINNER: St. John's
+
+    ( 6) Louisville            67.3%  vs
+  ✓ (11) South Florida         32.7%  →  WINNER: South Florida ← UPSET
+
+  ✓ ( 8) Ohio State            64.6%  vs
+    ( 9) TCU                   35.4%  →  WINNER: Ohio State
+
+  ✓ ( 1) Florida               89.6%  vs
+    (16) Lehigh                10.4%  →  WINNER: Florida
+
+    ( 7) UCLA                  65.4%  vs
+  ✓ (10) UCF                   34.6%  →  WINNER: UCF ← UPSET
+
+  ✓ ( 3) Illinois              90.4%  vs
+    (14) Pennsylvania          9.6%  →  WINNER: Illinois
+
+  ✓ ( 4) Nebraska              83.2%  vs
+    (13) Troy                  16.8%  →  WINNER: Nebraska
+
+  ✓ ( 5) Vanderbilt            69.0%  vs
+    (12) McNeese               31.0%  →  WINNER: Vanderbilt
+
+    ( 6) North Carolina        64.3%  vs
+  ✓ (11) VCU                   35.7%  →  WINNER: VCU ← UPSET
+
+    ( 7) Saint Mary's          63.4%  vs
+  ✓ (10) Texas A&M             36.6%  →  WINNER: Texas A&M ← UPSET
+
+    ( 8) Clemson               35.1%  vs
+  ✓ ( 9) Iowa                  64.9%  →  WINNER: Iowa ← UPSET
+
+  ✓ ( 2) Houston               94.3%  vs
+    (15) Idaho                 5.7%  →  WINNER: Houston
+
+  ✓ ( 2) Iowa State            91.0%  vs
+    (15) Tennessee State       9.0%  →  WINNER: Iowa State
+
+
+ROUND OF 32
+--------------------------------------------------
+  ✓ ( 4) Alabama               77.6%  vs
+    (12) Akron                 22.4%  →  WINNER: Alabama
+
+  ✓ ( 4) Arkansas              66.8%  vs
+    ( 5) Wisconsin             33.2%  →  WINNER: Arkansas
+
+  ✓ ( 3) Gonzaga               59.2%  vs
+    ( 6) BYU                   40.8%  →  WINNER: Gonzaga
+
+  ✓ ( 2) Purdue                76.5%  vs
+    (10) Missouri              23.5%  →  WINNER: Purdue
+
+  ✓ ( 1) Arizona               78.6%  vs
+    ( 9) Utah State            21.4%  →  WINNER: Arizona
+
+  ✓ ( 3) Virginia              63.0%  vs
+    ( 6) Tennessee             37.0%  →  WINNER: Virginia
+
+  ✓ ( 1) Michigan              71.4%  vs
+    ( 8) Georgia               28.6%  →  WINNER: Michigan
+
+  ✓ ( 1) Duke                  76.2%  vs
+    ( 8) Ohio State            23.8%  →  WINNER: Duke
+
+  ✓ ( 3) Michigan State        75.0%  vs
+    (11) South Florida         25.0%  →  WINNER: Michigan State
+
+  ✓ ( 2) Iowa State            70.9%  vs
+    (10) Santa Clara           29.1%  →  WINNER: Iowa State
+
+    ( 4) Kansas                40.1%  vs
+  ✓ ( 5) St. John's            59.9%  →  WINNER: St. John's ← UPSET
+
+  ✓ ( 2) UConn                 78.7%  vs
+    (10) UCF                   21.3%  →  WINNER: UConn
+
+    ( 4) Nebraska              42.0%  vs
+  ✓ ( 5) Vanderbilt            58.0%  →  WINNER: Vanderbilt ← UPSET
+
+  ✓ ( 3) Illinois              82.0%  vs
+    (11) VCU                   18.0%  →  WINNER: Illinois
+
+  ✓ ( 1) Florida               72.8%  vs
+    ( 9) Iowa                  27.2%  →  WINNER: Florida
+
+  ✓ ( 2) Houston               84.0%  vs
+    (10) Texas A&M             16.0%  →  WINNER: Houston
+
+
+SWEET 16
+--------------------------------------------------
+  ✓ ( 1) Duke                  77.1%  vs
+    ( 5) St. John's            22.9%  →  WINNER: Duke
+
+  ✓ ( 2) Purdue                57.9%  vs
+    ( 3) Gonzaga               42.1%  →  WINNER: Purdue
+
+  ✓ ( 1) Arizona               77.1%  vs
+    ( 4) Arkansas              22.9%  →  WINNER: Arizona
+
+  ✓ ( 1) Michigan              64.9%  vs
+    ( 4) Alabama               35.1%  →  WINNER: Michigan
+
+  ✓ ( 2) Houston               54.1%  vs
+    ( 3) Illinois              45.9%  →  WINNER: Houston
+
+  ✓ ( 1) Florida               64.3%  vs
+    ( 5) Vanderbilt            35.7%  →  WINNER: Florida
+
+  ✓ ( 2) UConn                 60.1%  vs
+    ( 3) Michigan State        39.9%  →  WINNER: UConn
+
+  ✓ ( 2) Iowa State            62.4%  vs
+    ( 3) Virginia              37.6%  →  WINNER: Iowa State
+
+
+ELITE 8
+--------------------------------------------------
+  ✓ ( 1) Duke                  72.7%  vs
+    ( 2) UConn                 27.3%  →  WINNER: Duke
+
+  ✓ ( 1) Michigan              55.1%  vs
+    ( 2) Iowa State            44.9%  →  WINNER: Michigan
+
+  ✓ ( 1) Arizona               68.3%  vs
+    ( 2) Purdue                31.7%  →  WINNER: Arizona
+
+  ✓ ( 1) Florida               50.7%  vs
+    ( 2) Houston               49.3%  →  WINNER: Florida
+
+
+FINAL FOUR
+--------------------------------------------------
+  ✓ ( 1) Duke                  58.7%  vs
+    ( 1) Florida               41.3%  →  WINNER: Duke
+
+    ( 1) Michigan              47.1%  vs
+  ✓ ( 1) Arizona               52.9%  →  WINNER: Arizona
+
+
+CHAMPIONSHIP
+--------------------------------------------------
+  ✓ ( 1) Duke                  57.3%  vs
+    ( 1) Arizona               42.7%  →  WINNER: Duke
